@@ -1,0 +1,304 @@
+{
+  "cast": {
+    "ben": "ben",
+    "mia": "mia",
+    "lily": "lily",
+    "principal": "principal",
+    "teacher": "teacher"
+  },
+  "beats": [
+    {
+      "text": "In this town, school ends at 3:33, and Ben sprinted down the stairs with Mia and Lily.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "run",
+          "to": [
+            1.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "run",
+          "to": [
+            -1.0,
+            -1.5
+          ],
+          "at": 0
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The ceiling tiles rattled as they reached the main lobby doors.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "lily": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "lily",
+          "do": "shock",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "lily",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Ben jammed the brass key into the heavy lock, but the key stuck halfway.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Mia grabbed the handle with both hands, and together they twisted it with all their strength.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "hop",
+          "at": "w3"
+        },
+        {
+          "who": "mia",
+          "do": "hop",
+          "at": "w3"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "With a loud click, the front doors burst open, and all three tumbled onto the grass.",
+      "set": "school_front",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "fall",
+          "at": "w4"
+        },
+        {
+          "who": "mia",
+          "do": "fall",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "A second later, the heavy metal seal locked into place, and the shaking stopped.",
+      "set": "school_front",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "get_up",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "get_up",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "happy",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

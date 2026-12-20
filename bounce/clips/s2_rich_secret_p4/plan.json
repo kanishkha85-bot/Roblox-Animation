@@ -1,0 +1,322 @@
+{
+  "cast": {
+    "theo": "theo",
+    "jax": "jax",
+    "principal": "principal",
+    "mia": "mia",
+    "mayor": "mayor"
+  },
+  "beats": [
+    {
+      "text": "In this town, the rich have a secret, and Theo barely escaped the mansion.",
+      "set": "driveway",
+      "place": {
+        "theo": [
+          -7.0,
+          0.5,
+          -90
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            -2.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "get_up",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            5.0,
+            0.5
+          ],
+          "at": "w2"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "theo",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The next morning at school, nobody believed him when he tried to warn the other kids.",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "sad",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Even worse, Jax told everyone that Theo had stolen money from the principal's office.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "jax": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "point",
+          "xy": [
+            -2.5,
+            0.5
+          ],
+          "at": "w2"
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The principal suspended Theo on the spot and told him to clean out his locker.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "principal",
+          "do": "point",
+          "xy": [
+            -2.5,
+            0.5
+          ],
+          "at": "w3"
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "sad",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "They were setting him up so nobody would care when he disappeared on Friday.",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "nod",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "But Mia had a plan, and she pulled a small camera out of her backpack.",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "happy",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

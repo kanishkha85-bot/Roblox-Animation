@@ -71,6 +71,12 @@ def blender_exe(required=True):
     return None
 
 
+def blender_args():
+    """Extra CLI flags for Blender (e.g. --gpu-backend opengl from settings.json)."""
+    backend = load().get("gpu_backend") or ""
+    return ["--gpu-backend", str(backend)] if backend else []
+
+
 def _ver(path):
     import re
     m = re.search(r"Blender\s*([\d.]+)", path)

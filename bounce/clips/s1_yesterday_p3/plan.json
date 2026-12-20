@@ -1,0 +1,698 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, nobody remembers yesterday, so Leo stayed awake past midnight to watch.",
+      "speaker": "narrator",
+      "set": "bedroom",
+      "place": {
+        "leo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "dad": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "leo",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "At twelve o'clock sharp, a low hum shook the floor and streetlights flickered.",
+      "speaker": "narrator",
+      "set": "driveway",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "neutral",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Leo hid behind the mailbox as his dad walked outside like a robot.",
+      "speaker": "narrator",
+      "set": "driveway",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Dad, where are you going so late at night, can you hear me?",
+      "speaker": "leo",
+      "set": "driveway",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "His dad did not blink or answer, and every neighbor stepped outside too.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "mom": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "blank",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "mom",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mom",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "They all stood silently in the park under the flickering streetlamps.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Then an old man with a grey beard walked past carrying a silver box.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "gary": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "neutral",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "gary",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "gary",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "A bright blue light pulsed from the box and washed over the whole street.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "gary": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mom": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "neutral",
+          "at": 0
+        },
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "gary",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "gary",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mom",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Leo accidentally stepped on a dry twig, and the loud snap echoed.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "fall",
+          "at": "w5"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Stop right there, kid, how are you still awake during the reset?",
+      "speaker": "gary",
+      "set": "park",
+      "place": {
+        "gary": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "gary",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "gary",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Leo scrambled to his feet and sprinted toward the playground fence.",
+      "speaker": "narrator",
+      "set": "playground",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "He knew the old man would come looking for him before sunrise.",
+      "speaker": "narrator",
+      "set": "playground",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    }
+  ]
+}

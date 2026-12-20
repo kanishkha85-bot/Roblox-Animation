@@ -1,0 +1,319 @@
+{
+  "cast": {
+    "ben": "ben",
+    "mia": "mia",
+    "lily": "lily",
+    "principal": "principal",
+    "teacher": "teacher"
+  },
+  "beats": [
+    {
+      "text": "In this town, school ends at exactly 3:33, and nobody is allowed inside after.",
+      "set": "school_front",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "run",
+          "to": [
+            -1.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "wave",
+          "at": "w4"
+        },
+        {
+          "who": "ben",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Every afternoon at 3:33, the hallway clock freezes and every classroom door locks.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "get_up",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        },
+        {
+          "who": "mia",
+          "do": "shock",
+          "at": "w6"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Then a cold voice plays over the speakers, telling everyone to leave immediately.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "lily": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "lily",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "point",
+          "xy": [
+            0.0,
+            3.0
+          ],
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "lily",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Today, Ben dropped his notebook, and by the time he grabbed it, the doors were locked.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Mia and Lily were trapped inside the dark hallway with him.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -4.0,
+          0.5,
+          15
+        ],
+        "mia": [
+          0.0,
+          0.5,
+          0
+        ],
+        "lily": [
+          4.0,
+          0.5,
+          -15
+        ]
+      },
+      "do": [
+        {
+          "who": "lily",
+          "do": "face",
+          "face": "sad",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "nod",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Then the old elevator at the end of the hall dinged open all by itself.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "xy": [
+            6.0,
+            0.5
+          ],
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

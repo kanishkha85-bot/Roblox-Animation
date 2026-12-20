@@ -1,0 +1,315 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, nobody remembers yesterday, and the old man blocked Leo at the school gate.",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "run",
+          "to": [
+            -2.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "gary",
+          "do": "point",
+          "xy": [
+            -2.5,
+            0.5
+          ],
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "angry",
+          "at": "w3"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "He told Leo that the town was an experiment, and everyone's memory was wiped to keep them safe.",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "nod",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Safe from what, Leo shouted, stepping closer to the old man.",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -0.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Gary pointed toward the edge of the playground where a tall fence had a warning sign.",
+      "set": "playground",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "point",
+          "xy": [
+            6.0,
+            2.0
+          ],
+          "at": "w1"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Five years ago, a storm broke the sky, and this town was the only place left standing.",
+      "set": "playground",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "sad",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w6"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "People panicked every day until we built the reset machine so everyone could live in peace.",
+      "set": "playground",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "nod",
+          "at": "w3"
+        },
+        {
+          "who": "leo",
+          "do": "fall",
+          "at": "w7"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

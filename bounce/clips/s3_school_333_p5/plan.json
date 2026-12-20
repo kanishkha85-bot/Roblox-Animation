@@ -1,0 +1,317 @@
+{
+  "cast": {
+    "ben": "ben",
+    "mia": "mia",
+    "lily": "lily",
+    "principal": "principal",
+    "teacher": "teacher"
+  },
+  "beats": [
+    {
+      "text": "In this town, school ends at 3:33, and the principal was actually protecting them.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "run",
+          "to": [
+            -2.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "principal",
+          "do": "run",
+          "to": [
+            0.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "nod",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "He explained that the old principal had vanished twenty years ago sealing the basement.",
+      "set": "school_hall",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "sad",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Every afternoon at 3:33, the principal had to lock the school and reset the brass valve.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "nod",
+          "at": "w2"
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "worried",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Because the three kids were still inside, the automatic lock had jammed halfway.",
+      "set": "school_hall",
+      "place": {
+        "lily": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "lily",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "angry",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "lily",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The principal handed Ben the brass key and pointed to the emergency stairwell.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "point",
+          "xy": [
+            -6.0,
+            0.5
+          ],
+          "at": "w4"
+        },
+        {
+          "who": "ben",
+          "do": "nod",
+          "at": "w6"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Get to the front doors and unlock them from the outside, he yelled over the rumble.",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "run",
+          "to": [
+            -7.0,
+            0.5
+          ],
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "run",
+          "to": [
+            -6.0,
+            -1.5
+          ],
+          "at": "w2"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

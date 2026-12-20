@@ -1,0 +1,304 @@
+{
+  "cast": {
+    "theo": "theo",
+    "jax": "jax",
+    "principal": "principal",
+    "mia": "mia",
+    "mayor": "mayor"
+  },
+  "beats": [
+    {
+      "text": "In this town, the rich have a secret, and Friday night finally arrived.",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            -1.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "wave",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Theo and Mia sneaked back into the school gym where the secret ceremony was starting.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "walk",
+          "to": [
+            -0.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "walk",
+          "to": [
+            1.5,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The mayor stood on stage in front of all the richest parents in town.",
+      "set": "school_hall",
+      "place": {
+        "mayor": [
+          0.0,
+          0.5,
+          10
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "wave",
+          "at": 0
+        },
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "happy",
+          "at": "w3"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mayor",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "He announced that Theo's scholarship was officially canceled and his records were erased.",
+      "set": "school_hall",
+      "place": {
+        "mayor": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "point",
+          "xy": [
+            3.5,
+            0.5
+          ],
+          "at": "w3"
+        },
+        {
+          "who": "principal",
+          "do": "nod",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mayor",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Jax's dad cheered from the front row while Mia recorded every single word on her camera.",
+      "set": "school_hall",
+      "place": {
+        "jax": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "hop",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "jax",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Then Theo stepped out from behind the curtain and shouted, Turn on the projector.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mayor": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            -0.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "mayor",
+          "do": "shock",
+          "at": "w6"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

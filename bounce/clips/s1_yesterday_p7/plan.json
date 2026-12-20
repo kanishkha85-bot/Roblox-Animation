@@ -1,0 +1,320 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, nobody remembers yesterday, and Leo had one choice before midnight.",
+      "set": "playground",
+      "place": {
+        "leo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "run",
+          "to": [
+            -2.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "get_up",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "He looked at Mia laughing on the swings, completely happy without any painful memories.",
+      "set": "playground",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "wave",
+          "at": "w3"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "If Leo destroyed the reset machine, everyone would remember the storm and lose their peace.",
+      "set": "park",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "sad",
+          "at": 0
+        },
+        {
+          "who": "gary",
+          "do": "nod",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "But if he left it running, nobody would ever truly grow up or remember their own lives.",
+      "set": "park",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            2.5,
+            0.5
+          ],
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "So Leo took a deep breath, walked up to the silver box, and pressed the red off button.",
+      "set": "park",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            0.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "gary",
+          "do": "shock",
+          "at": "w7"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The next morning, Mia ran up to Leo smiling and said, Hey, I finally remember yesterday.",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "run",
+          "to": [
+            1.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w5"
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": "w6"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,319 @@
+{
+  "cast": {
+    "theo": "theo",
+    "jax": "jax",
+    "principal": "principal",
+    "mia": "mia",
+    "mayor": "mayor"
+  },
+  "beats": [
+    {
+      "text": "In this town, the rich have a secret, and poor students who find out disappear.",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "jax": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            -1.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "angry",
+          "at": "w4"
+        },
+        {
+          "who": "theo",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Theo just won a free scholarship to the richest high school in the entire town.",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "get_up",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "principal",
+          "do": "nod",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "On his first day, the popular rich kid Jax bumped his shoulder and laughed coldly.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "jax": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "walk",
+          "to": [
+            -0.2,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "sad",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Enjoy it while you last, scholarship kid, Jax whispered before walking away.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "jax": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "point",
+          "xy": [
+            -2.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "jax",
+          "do": "walk",
+          "to": [
+            7.0,
+            0.5
+          ],
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "At lunch, Mia whispered to Theo that one scholarship student vanishes every single year.",
+      "set": "cafeteria",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Their names are wiped from every school record, and nobody ever asks where they went.",
+      "set": "cafeteria",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "nod",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "worried",
+          "at": "w6"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

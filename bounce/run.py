@@ -80,8 +80,10 @@ def main():
     if os.path.isdir(fdir) and not args.frames:
         for f in glob.glob(os.path.join(fdir, "*.png")):
             os.remove(f)
-    cmd = [blender_exe(), "-b", "--python", os.path.join(HERE, "render", "blender_render.py"), "--", bake, fdir,
-           "--res", args.res, "--samples", str(args.samples), "--blur", str(args.blur), "--dof", str(args.dof)]
+    s = _settings()
+    cmd = [s.blender_exe(), "-b"] + s.blender_args() + ["--python", os.path.join(HERE, "render", "blender_render.py"),
+           "--", bake, fdir, "--res", args.res, "--samples", str(args.samples), "--blur", str(args.blur),
+           "--dof", str(args.dof)]
     if args.frames:
         cmd += ["--frames", args.frames]
     if args.quality:

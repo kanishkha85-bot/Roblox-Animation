@@ -68,10 +68,19 @@ if FR:
 ee = scene.eevee
 ee.taa_render_samples = SAMPLES
 final = QUALITY == "final"
-for attr, val in (("use_shadows", True), ("use_raytracing", final), ("shadow_ray_count", 3 if final else 1),
-                  ("shadow_step_count", 12 if final else 6), ("use_fast_gi", True),
-                  ("fast_gi_distance", 6.0), ("shadow_resolution_scale", 1.0 if final else 0.5),
-                  ("bokeh_max_size", 60.0), ("gi_diffuse_bounces", 2)):
+_fast_render = False
+try:
+    sys.path.insert(0, ROOT)
+    import settings as _proj_settings
+    _fast_render = bool(_proj_settings.load().get("fast_render", False))
+except Exception:
+    pass
+for attr, val in (("use_shadows", True), ("use_raytracing", final and not _fast_render),
+                  ("shadow_ray_count", 2 if (final and not _fast_render) else 1),
+                  ("shadow_step_count", 8 if (final and not _fast_render) else 6),
+                  ("use_fast_gi", not _fast_render),
+                  ("fast_gi_distance", 6.0), ("shadow_resolution_scale", 1.0 if (final and not _fast_render) else 0.5),
+                  ("bokeh_max_size", 60.0), ("gi_diffuse_bounces", 1 if _fast_render else 2)):
     try:
         setattr(ee, attr, val)
     except Exception:

@@ -1,0 +1,308 @@
+{
+  "cast": {
+    "theo": "theo",
+    "jax": "jax",
+    "principal": "principal",
+    "mia": "mia",
+    "mayor": "mayor"
+  },
+  "beats": [
+    {
+      "text": "In this town, the rich have a secret, and Theo followed the mayor's black car.",
+      "set": "driveway",
+      "place": {
+        "theo": [
+          0.0,
+          0.5,
+          10
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            0.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "worried",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "theo",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The car stopped in front of a giant mansion at the top of the hill.",
+      "set": "driveway",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mayor": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            5.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Theo sneaked past the front gate and saw Jax's dad shaking hands with the mayor.",
+      "set": "park",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mayor": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "wave",
+          "at": "w3"
+        },
+        {
+          "who": "theo",
+          "do": "point",
+          "xy": [
+            2.5,
+            0.5
+          ],
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "They were holding a golden trophy with the names of every missing scholarship student.",
+      "set": "park",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mayor": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mayor",
+          "do": "nod",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Every year, the rich families traded one poor student's future to keep their own kids on top.",
+      "set": "park",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mayor": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "happy",
+          "at": "w5"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Suddenly a bright flashlight hit Theo's face, and two security guards ran toward him.",
+      "set": "driveway",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "jax": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "shock",
+          "at": 0
+        },
+        {
+          "who": "jax",
+          "do": "run",
+          "to": [
+            1.0,
+            0.5
+          ],
+          "at": "w3"
+        },
+        {
+          "who": "theo",
+          "do": "fall",
+          "at": "w7"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}

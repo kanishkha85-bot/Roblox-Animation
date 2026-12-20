@@ -1,0 +1,314 @@
+{
+  "cast": {
+    "theo": "theo",
+    "jax": "jax",
+    "principal": "principal",
+    "mia": "mia",
+    "mayor": "mayor"
+  },
+  "beats": [
+    {
+      "text": "In this town, the rich have a secret, and Theo just put it on the big screen.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "mayor": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            -2.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "point",
+          "xy": [
+            2.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The golden folder with every crossed-out student's face appeared above the stage.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "principal",
+          "do": "fall",
+          "at": "w6"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Parents gasped in shock as Mia's live video streamed straight to every phone in town.",
+      "set": "school_hall",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "jax": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "shock",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "The mayor tried to unplug the projector, but Theo blocked the stage steps.",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mayor": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "run",
+          "to": [
+            0.5,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "angry",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        0,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Within five minutes, police sirens echoed outside the school front doors.",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mayor": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "nod",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mayor",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    },
+    {
+      "text": "Jax's dad and the mayor were led outside while the whole town watched.",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "walk",
+          "to": [
+            -6.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "sad",
+          "at": "w4"
+        }
+      ],
+      "life": [
+        1,
+        0
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mayor",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ]
+    }
+  ]
+}
