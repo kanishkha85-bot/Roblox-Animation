@@ -452,15 +452,21 @@ def build_compositor(lk):
         cur = ex.outputs["Image"]
     if lk.get("bloom"):
         g = N.new("CompositorNodeGlare")
-        g.inputs["Type"].default_value = "Bloom"
-        try:
-            g.inputs["Quality"].default_value = "High" if final else "Medium"
-        except Exception:
-            pass
-        g.inputs["Threshold"].default_value = lk.get("bloom_threshold", 0.9)
-        g.inputs["Smoothness"].default_value = 0.25
-        g.inputs["Strength"].default_value = lk["bloom"]
-        g.inputs["Size"].default_value = lk.get("bloom_size", 0.55)
+        if "Type" in g.inputs:
+            g.inputs["Type"].default_value = "Bloom"
+            try:
+                g.inputs["Quality"].default_value = "High" if final else "Medium"
+            except Exception:
+                pass
+            g.inputs["Threshold"].default_value = lk.get("bloom_threshold", 0.9)
+            g.inputs["Smoothness"].default_value = 0.25
+            g.inputs["Strength"].default_value = lk["bloom"]
+            g.inputs["Size"].default_value = lk.get("bloom_size", 0.55)
+        else:
+            g.glare_type = "BLOOM"
+            g.quality = "HIGH" if final else "MEDIUM"
+            g.threshold = lk.get("bloom_threshold", 0.9)
+            g.mix = min(1.0, max(-1.0, lk["bloom"] - 1.0))
         L(cur, g.inputs["Image"])
         cur = g.outputs["Image"]
     to = N.new("CompositorNodeConvertColorSpace")
