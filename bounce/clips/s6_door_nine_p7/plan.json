@@ -1,0 +1,681 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, never open door number nine, unless you are ready for the truth.",
+      "speaker": "narrator",
+      "set": "driveway",
+      "place": {
+        "theo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "mia": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "theo",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "One last time, Theo checked the old basement blueprint.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Every vent in the building was clean and quiet now.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Upstairs in the dining room, Theo's family celebrated with pizza.",
+      "speaker": "narrator",
+      "set": "dining_room",
+      "place": {
+        "mom": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "mom",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mom",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "To the bravest detective on Elm Street!",
+      "speaker": "dad",
+      "set": "dining_room",
+      "place": {
+        "dad": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "theo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "dad",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "dad",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "theo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "At the playground, Mia, Ben, and Theo raced to the swings.",
+      "speaker": "narrator",
+      "set": "playground",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Nobody ever whispered spooky stories about the ninth floor again.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Instead, laughter echoed from behind door number nine every evening.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Thank you so much for watching all seven parts of this story!",
+      "speaker": "theo",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Don't forget to like and subscribe for more town mysteries!",
+      "speaker": "mia",
+      "set": "school_front",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "theo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "theo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "See you in the next adventure!",
+      "speaker": "theo",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "In this town, every locked door has a story.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    }
+  ]
+}

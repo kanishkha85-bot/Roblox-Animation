@@ -1,0 +1,681 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, nobody is who they say, until everyone told the truth.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "jax": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "leo",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Outside on the front lawn, Leo stood awkwardly in front of his friends.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "jax": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "neutral",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "I am really sorry for hiding who I was from all of you.",
+      "speaker": "leo",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "nora": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "sad",
+          "at": 0
+        },
+        {
+          "who": "nora",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "nora",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Jax smiled and said they had all been hiding something too.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "jax": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "jax",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "jax",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "At least now we know the real versions of each other.",
+      "speaker": "nora",
+      "set": "school_front",
+      "place": {
+        "nora": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "nora",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "nora",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "nora",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Zoe laughed and handed Leo a brand new school hoodie.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "zoe": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "zoe",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "zoe",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Does this mean you are staying at Maple Hill for real now?",
+      "speaker": "zoe",
+      "set": "school_front",
+      "place": {
+        "zoe": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "zoe",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "zoe",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Leo's dad walked up and smiled at the group of friends.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "dad": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "dad",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "dad",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "The case is closed, so you can finally just be a normal kid.",
+      "speaker": "dad",
+      "set": "school_front",
+      "place": {
+        "dad": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "dad",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "dad",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Mia ran up and joined the group for a celebration at the park.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "No more fake names, no more anonymous accounts.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "jax": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "For the first time, everyone in the crew was completely real.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "nora": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "zoe": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "nora",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "nora",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "nora",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "zoe",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    }
+  ]
+}

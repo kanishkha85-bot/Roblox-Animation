@@ -1,0 +1,701 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, one person is not real, and the lab signal was fading.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "milo": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "kai",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Milo led Kai behind the school playground toward an old metal door.",
+      "speaker": "narrator",
+      "set": "playground",
+      "place": {
+        "milo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "milo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "milo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Mia followed them quietly because she wanted to know the truth.",
+      "speaker": "narrator",
+      "set": "playground",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Kai, why are you talking to the empty air by the fence?",
+      "speaker": "mia",
+      "set": "playground",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Trust me, Mia, there is a hidden room right under this playground.",
+      "speaker": "kai",
+      "set": "playground",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "They stepped inside the map room filled with glowing blue screens.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Suddenly, Mia gasped because Milo appeared on the main monitor.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Oh my goodness, Kai, you were telling the truth the whole time!",
+      "speaker": "mia",
+      "set": "map_room",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "The screen flashed a red warning: Memory battery at five percent.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "sad",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "If the battery hits zero, Milo will disappear forever!",
+      "speaker": "kai",
+      "set": "map_room",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "They heard footsteps outside as the principal walked toward the door.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "principal": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "principal",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "principal",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Nobody is allowed down here, shut that machine off right now!",
+      "speaker": "principal",
+      "set": "map_room",
+      "place": {
+        "principal": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "principal",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "principal",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    }
+  ]
+}

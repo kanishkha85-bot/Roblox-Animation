@@ -1,0 +1,701 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, time stops at midnight, and only Leo can still move.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "leo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "mia": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "leo",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Every night at twelve o'clock, the entire town freezes like a statue.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Cars stop in the street, birds freeze, and even rain hangs in the air.",
+      "speaker": "narrator",
+      "set": "driveway",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Leo walked into his living room and waved in front of his mom.",
+      "speaker": "narrator",
+      "set": "dining_room",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mom": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mom",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Mom? Dad? Why is everyone frozen solid at midnight?",
+      "speaker": "leo",
+      "set": "dining_room",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mom": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mom",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "He stepped outside onto the empty street under the frozen moon.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "blank",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Everything was completely silent until Leo heard footsteps behind him.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "He spun around and saw Mia walking toward him with a glowing watch!",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Wait, Mia, you can move during the midnight freeze too?",
+      "speaker": "leo",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Keep your voice down, Leo, we only have one hour before time restarts.",
+      "speaker": "mia",
+      "set": "school_front",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Mia looked terrified as she checked the glowing blue watch.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Someone else is moving in the frozen town, and they are changing the past.",
+      "speaker": "mia",
+      "set": "park",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    }
+  ]
+}

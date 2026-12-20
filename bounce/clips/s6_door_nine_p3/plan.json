@@ -1,0 +1,705 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, never open door number nine, and someone was inside the basement.",
+      "speaker": "narrator",
+      "set": "driveway",
+      "place": {
+        "theo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "mia": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "theo",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Theo shone his flashlight and saw an old tape machine humming.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "It was recording every voice from the air vents across the building!",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "theo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "theo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Someone is using speakers behind door nine to scare the tenants away!",
+      "speaker": "theo",
+      "set": "map_room",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Before they could unplug it, Gary stepped out of the shadows.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "gary": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "theo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "gary",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "gary",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "theo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "You kids were supposed to stay out of the basement!",
+      "speaker": "gary",
+      "set": "map_room",
+      "place": {
+        "gary": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "theo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "gary",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "gary",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "theo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Theo and Mia dashed past Gary and sprinted up the stairs.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "They ran straight to door number nine while Gary chased them.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "gary": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "gary",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Help me push the handle, Mia, we have to see what is inside!",
+      "speaker": "theo",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "With a loud creak, door number nine swung wide open.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "fall",
+          "at": "w5"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Inside was not a monster\u2014it was a room full of stolen family heirlooms.",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "theo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "theo",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "theo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Gary had been scaring families out of the building to steal their things!",
+      "speaker": "narrator",
+      "set": "map_room",
+      "place": {
+        "gary": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "theo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "gary",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "theo",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "gary",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "gary",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "theo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,705 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, nobody is who they say, and Nora's secret was exposed next.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "jax": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "leo",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "The next morning, Nora walked into class looking terrified.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "nora": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "nora",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "nora",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "nora",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "TruthHunter posted that Nora was actually transferring from a rival town.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "zoe": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "nora": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "nora",
+          "do": "face",
+          "face": "sad",
+          "at": "w2"
+        },
+        {
+          "who": "zoe",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "zoe",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "nora",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "You told us you grew up here, Nora, why did you lie to us?",
+      "speaker": "zoe",
+      "set": "school_hall",
+      "place": {
+        "zoe": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "nora": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "nora",
+          "do": "face",
+          "face": "sad",
+          "at": "w2"
+        },
+        {
+          "who": "zoe",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "zoe",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "nora",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "I only wanted a fresh start where nobody knew my past!",
+      "speaker": "nora",
+      "set": "school_hall",
+      "place": {
+        "nora": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "zoe": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "nora",
+          "do": "face",
+          "face": "sad",
+          "at": 0
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "nora",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "nora",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "zoe",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Before Leo could comfort her, Zoe's phone chimed loudly.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "zoe": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "zoe",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "zoe",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "The account revealed Zoe was actually the principal's undercover daughter.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "zoe": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "principal": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "zoe",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "zoe",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "principal",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Wait, you have been spying on us for your dad this whole time?",
+      "speaker": "jax",
+      "set": "cafeteria",
+      "place": {
+        "jax": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "zoe": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "zoe",
+          "do": "face",
+          "face": "sad",
+          "at": "w2"
+        },
+        {
+          "who": "jax",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "jax",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "zoe",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Every single one of Leo's three friends had been pretending.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "sad",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Leo, you have to be careful, TruthHunter might target you next.",
+      "speaker": "mia",
+      "set": "school_front",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "I have nothing to hide, Mia, I am just a normal transfer student.",
+      "speaker": "leo",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Or at least, that is what Leo wanted everyone to believe.",
+      "speaker": "narrator",
+      "set": "driveway",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "neutral",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    }
+  ]
+}

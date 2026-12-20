@@ -1,0 +1,709 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, nobody is who they say, and Ben was the real mastermind.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "leo": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "jax": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "leo",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "jax",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Leo and Mia traced Ben to the empty cafeteria after school.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "smug",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "You exposed everyone else just to distract us from what you stole!",
+      "speaker": "leo",
+      "set": "cafeteria",
+      "place": {
+        "leo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "leo",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "leo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Nobody will ever believe a fake student like you, Leo!",
+      "speaker": "ben",
+      "set": "cafeteria",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "smug",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "ben",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Unknown to Ben, Jax, Nora, and Zoe were listening at the door.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "jax": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "nora": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "nora",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "jax",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "jax",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "nora",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Ben pulled a USB drive out of his pocket and laughed.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "smug",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "ben",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "I sold the final exam answers to half the school and blamed you!",
+      "speaker": "ben",
+      "set": "cafeteria",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "leo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "smug",
+          "at": 0
+        },
+        {
+          "who": "leo",
+          "do": "face",
+          "face": "angry",
+          "at": "w2"
+        },
+        {
+          "who": "ben",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "leo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Suddenly, the principal stepped inside with Jax, Nora, and Zoe.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "principal": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "principal",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "principal",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "We heard every single word, Ben, hand over that USB drive now!",
+      "speaker": "principal",
+      "set": "cafeteria",
+      "place": {
+        "principal": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "principal",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "principal",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Ben tried to run, but Jax blocked the cafeteria exit.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "jax": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "jax",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "jax",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Not so fast, TruthHunter, your game is finally over.",
+      "speaker": "jax",
+      "set": "cafeteria",
+      "place": {
+        "jax": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "jax",
+          "do": "face",
+          "face": "smug",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "sad",
+          "at": "w2"
+        },
+        {
+          "who": "jax",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "jax",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Ben dropped the USB drive and was led to the principal's office.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "principal": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "principal",
+          "do": "face",
+          "face": "angry",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "sad",
+          "at": "w2"
+        },
+        {
+          "who": "principal",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "principal",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    }
+  ]
+}

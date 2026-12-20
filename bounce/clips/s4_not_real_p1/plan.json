@@ -1,0 +1,701 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, one person is not real, and only Kai can see him.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "milo": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "kai",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Kai just moved into town and met a quiet classmate named Milo.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Hey Kai, welcome to Maple Hill, I can show you around.",
+      "speaker": "leo",
+      "set": "school_front",
+      "place": {
+        "milo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "milo",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "milo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "At lunch, Kai sat with Mia and pointed toward Milo's table.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "neutral",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Who are you pointing at, Kai? That table is completely empty.",
+      "speaker": "mia",
+      "set": "cafeteria",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Kai blinked, because Milo was sitting right there waving back.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "milo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "milo",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "milo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Wait, you really cannot see Milo sitting right next to us?",
+      "speaker": "kai",
+      "set": "cafeteria",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Mia looked scared and told Kai to stop joking around.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "After school, Kai asked the teacher to check Milo's attendance.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "teacher": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "teacher",
+          "do": "face",
+          "face": "neutral",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "teacher",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "There is no student named Milo enrolled in this school, Kai.",
+      "speaker": "teacher",
+      "set": "school_hall",
+      "place": {
+        "teacher": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "teacher",
+          "do": "face",
+          "face": "worried",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "teacher",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "teacher",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Kai walked outside and found Milo waiting by the playground.",
+      "speaker": "narrator",
+      "set": "playground",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "They cannot see me, Kai, but I know everything about your family.",
+      "speaker": "leo",
+      "set": "playground",
+      "place": {
+        "milo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "smug",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w2"
+        },
+        {
+          "who": "milo",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "milo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    }
+  ]
+}

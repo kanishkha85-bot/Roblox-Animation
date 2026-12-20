@@ -1,0 +1,685 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, one person is not real, but now everyone could see him.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "milo": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "kai",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Kai brought his mom and dad to the school park after sunset.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mom": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "worried",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mom",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "When Milo stepped out from behind the trees, his mom froze.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "mom": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "shock",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mom",
+          "do": "shock",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mom",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Milo, is that really you? We missed you every single day.",
+      "speaker": "mom",
+      "set": "park",
+      "place": {
+        "mom": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "sad",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mom",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mom",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "His dad walked over and placed a hand on Milo's shoulder.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "dad": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "dad",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "dad",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Even as a digital projection, Milo was finally part of the family again.",
+      "speaker": "narrator",
+      "set": "park",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "The next morning, Milo walked into the school hallway with Kai.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "walk",
+          "to": [
+            -1.0,
+            0.5
+          ],
+          "at": 0
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Mia and Ben waved at Milo from across the lockers.",
+      "speaker": "narrator",
+      "set": "school_hall",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Hey Milo, want to join our science project team this week?",
+      "speaker": "ben",
+      "set": "school_hall",
+      "place": {
+        "ben": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "ben",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "ben",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "I would love that, Ben, thanks for making me feel real!",
+      "speaker": "leo",
+      "set": "school_hall",
+      "place": {
+        "milo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "ben": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "ben",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "milo",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "milo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "ben",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Nobody in town ever questioned where Milo lived anymore.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Because sometimes family is more real than anything else.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    }
+  ]
+}

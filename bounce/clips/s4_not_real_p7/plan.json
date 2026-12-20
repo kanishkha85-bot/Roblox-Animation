@@ -1,0 +1,677 @@
+{
+  "cast": {
+    "leo": "red",
+    "mia": "mia",
+    "ben": "ben",
+    "jax": "jax",
+    "lily": "lily",
+    "nora": "nora",
+    "theo": "theo",
+    "kai": "kai",
+    "milo": "milo",
+    "zoe": "zoe",
+    "mom": "mom",
+    "dad": "dad",
+    "principal": "principal",
+    "teacher": "teacher",
+    "mayor": "mayor",
+    "gary": "gary"
+  },
+  "beats": [
+    {
+      "text": "In this town, one person is not real, and Kai's life was changed forever.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -7.0,
+          0.5,
+          -90
+        ],
+        "milo": [
+          3.5,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "run",
+          "to": [
+            -2.0,
+            0.5
+          ],
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "shock",
+          "at": "w5"
+        },
+        {
+          "who": "kai",
+          "do": "fall",
+          "at": "w8"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Every afternoon, Kai, Mia, and Milo hung out at the playground.",
+      "speaker": "narrator",
+      "set": "playground",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "They built a solar charger so Milo's signal would never fade.",
+      "speaker": "narrator",
+      "set": "playground",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Hey Kai, remember when everyone thought I was just in your head?",
+      "speaker": "leo",
+      "set": "playground",
+      "place": {
+        "milo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "milo",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "milo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Yeah, and now you are the smartest kid in our whole class!",
+      "speaker": "kai",
+      "set": "playground",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "At dinner, Kai's mom always set an extra plate at the table.",
+      "speaker": "narrator",
+      "set": "dining_room",
+      "place": {
+        "mom": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "dad": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mom",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "dad",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mom",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mom",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "dad",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Even the mayor stopped by to apologize for hiding the lab.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "sad",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mayor",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mayor",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "You kids proved that memories are worth protecting.",
+      "speaker": "mayor",
+      "set": "school_front",
+      "place": {
+        "mayor": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mayor",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "mayor",
+          "do": "point",
+          "xy": [
+            3.0,
+            0.5
+          ],
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mayor",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "In the cafeteria, Milo helped everyone with their math homework.",
+      "speaker": "narrator",
+      "set": "cafeteria",
+      "place": {
+        "milo": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "mia": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "happy",
+          "at": 0
+        },
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "happy",
+          "at": "w2"
+        },
+        {
+          "who": "milo",
+          "do": "nod",
+          "at": "w3"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "milo",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "mia",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        0,
+        0
+      ]
+    },
+    {
+      "text": "Thanks for watching our story, see you in the next town mystery!",
+      "speaker": "kai",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "Like and subscribe for the next part of In This Town!",
+      "speaker": "mia",
+      "set": "school_front",
+      "place": {
+        "mia": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "kai": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "mia",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "mia",
+          "do": "hop",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "mia",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "kai",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    },
+    {
+      "text": "In this town, even the impossible can become real.",
+      "speaker": "narrator",
+      "set": "school_front",
+      "place": {
+        "kai": [
+          -3.0,
+          0.5,
+          20
+        ],
+        "milo": [
+          3.0,
+          0.5,
+          -20
+        ]
+      },
+      "do": [
+        {
+          "who": "kai",
+          "do": "face",
+          "face": "joy",
+          "at": 0
+        },
+        {
+          "who": "milo",
+          "do": "face",
+          "face": "joy",
+          "at": "w2"
+        },
+        {
+          "who": "kai",
+          "do": "wave",
+          "at": "w2"
+        }
+      ],
+      "shots": [
+        {
+          "at": 0,
+          "on": "kai",
+          "size": "medium",
+          "az": 10
+        },
+        {
+          "at": "w4",
+          "on": "milo",
+          "size": "medium",
+          "az": -10
+        }
+      ],
+      "life": [
+        1,
+        0
+      ]
+    }
+  ]
+}
