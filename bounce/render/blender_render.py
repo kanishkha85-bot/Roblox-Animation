@@ -432,11 +432,16 @@ def face_image(fname):
 def build_compositor(lk):
     """Exposure -> bloom (glare) -> to sRGB -> saturation, contrast, lift -> back to linear.
     Grading in display space matches Roblox ColorCorrection (contrast pivots on mid grey)."""
-    ng = bpy.data.node_groups.new("bounce_comp", "CompositorNodeTree")
-    try:
-        ng.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
-    except Exception:
-        pass
+    if hasattr(scene, "compositing_node_group"):
+        ng = bpy.data.node_groups.new("bounce_comp", "CompositorNodeTree")
+        try:
+            ng.interface.new_socket("Image", in_out="OUTPUT", socket_type="NodeSocketColor")
+        except Exception:
+            pass
+    else:
+        scene.use_nodes = True
+        ng = scene.node_tree
+        ng.nodes.clear()
     N, L = ng.nodes, ng.links.new
     rl = N.new("CompositorNodeRLayers")
     cur = rl.outputs["Image"]
@@ -484,9 +489,10 @@ def build_compositor(lk):
     back = N.new("CompositorNodeConvertColorSpace")
     back.from_color_space, back.to_color_space = "sRGB", "Linear Rec.709"
     L(cur, back.inputs["Image"])
-    out = N.new("NodeGroupOutput")
+    out = N.new("NodeGroupOutput") if hasattr(scene, "compositing_node_group") else N.new("CompositorNodeComposite")
     L(back.outputs["Image"], out.inputs[0])
-    scene.compositing_node_group = ng
+    if hasattr(scene, "compositing_node_group"):
+        scene.compositing_node_group = ng
     try:
         scene.render.use_compositing = True
     except Exception:
