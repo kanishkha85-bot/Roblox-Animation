@@ -57,10 +57,25 @@ LOOK = bsets.look_for(SET_NAME, opt("--look", None) or data.get("look"))
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
-try:
-    scene.render.engine = "BLENDER_EEVEE"
-except TypeError:
-    scene.render.engine = "BLENDER_EEVEE_NEXT"
+USE_CYCLES = "--cycles" in argv
+if USE_CYCLES:
+    scene.render.engine = "CYCLES"
+    scene.cycles.samples = SAMPLES
+    scene.cycles.use_denoising = True
+    try:
+        prefs = bpy.context.preferences.addons["cycles"].preferences
+        prefs.compute_device_type = "CUDA"
+        prefs.get_devices()
+        for d in prefs.devices:
+            d.use = (d.type == "CUDA")
+        scene.cycles.device = "GPU"
+    except Exception:
+        pass
+else:
+    try:
+        scene.render.engine = "BLENDER_EEVEE"
+    except TypeError:
+        scene.render.engine = "BLENDER_EEVEE_NEXT"
 scene.render.resolution_x, scene.render.resolution_y = RES
 scene.render.resolution_percentage = 100
 scene.render.fps = data["fps"]
