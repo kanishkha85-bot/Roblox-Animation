@@ -57,7 +57,7 @@ LOOK = bsets.look_for(SET_NAME, opt("--look", None) or data.get("look"))
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 scene = bpy.context.scene
-USE_CYCLES = "--cycles" in argv
+USE_CYCLES = ("--use-gpu" in argv) or (os.environ.get("USE_CYCLES") == "1")
 if USE_CYCLES:
     scene.render.engine = "CYCLES"
     scene.cycles.samples = SAMPLES
